@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCVI - Supply Chain Vitality Index</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- D3.js for graph visualization -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>Supply Chain Vitality Index (SCVI)</h1>
+            <p class="tagline">Monocultures Fail. Ecosystems Thrive.</p>
+        </header>
+
+        <!-- Main Dashboard -->
+        <div class="dashboard">
+            <!-- SCVI Score Card -->
+            <div class="card score-card">
+                <h2>Current SCVI Score</h2>
+                <div class="score-display" id="scvi-score">
+                    <div class="score-number">--</div>
+                    <div class="score-rating">Loading...</div>
+                </div>
+                <div class="score-components" id="score-components">
+                    <!-- Filled by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Key Metrics -->
+            <div class="card metrics-card">
+                <h2>Key Metrics</h2>
+                <div class="metrics-grid" id="metrics-grid">
+                    <!-- Filled by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Quick Wins -->
+            <div class="card quick-wins-card">
+                <h2>Improvement Opportunities</h2>
+                <div class="quick-wins-list" id="quick-wins">
+                    <!-- Filled by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Demo Sections -->
+        <div class="demo-section">
+            <h2>Interactive Demo</h2>
+
+            <!-- Tab Navigation -->
+            <div class="tab-nav">
+                <button class="tab-btn active" data-tab="recommendation">
+                    Smart Recommendation Engine
+                </button>
+                <button class="tab-btn" data-tab="stress-test">
+                    Digital Twin Stress Test
+                </button>
+                <button class="tab-btn" data-tab="network">
+                    Supply Chain Network
+                </button>
+            </div>
+
+            <!-- Tab Content -->
+            <div class="tab-content">
+                <!-- Recommendation Tab -->
+                <div class="tab-pane active" id="recommendation-tab">
+                    <div class="demo-header">
+                        <h3>AI-Powered Procurement Decision Support</h3>
+                        <p>Compare supplier options with real-time SCVI impact analysis</p>
+                    </div>
+
+                    <button class="demo-button" id="run-recommendation">
+                        Run Demo: China vs. Mexico Supplier Comparison
+                    </button>
+
+                    <div class="comparison-results" id="comparison-results" style="display: none;">
+                        <!-- Filled by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Stress Test Tab -->
+                <div class="tab-pane" id="stress-test-tab">
+                    <div class="demo-header">
+                        <h3>Digital Twin Scenario Testing</h3>
+                        <p>Simulate supply chain disruptions to validate resilience</p>
+                    </div>
+
+                    <div class="scenario-selector">
+                        <label for="scenario-select">Select Scenario:</label>
+                        <select id="scenario-select">
+                            <option value="taiwan_crisis">Taiwan Semiconductor Crisis</option>
+                            <option value="tariff_surge">US-China Tariff Escalation</option>
+                            <option value="pandemic_v2">Regional Pandemic Outbreak</option>
+                        </select>
+                        <button class="demo-button" id="run-stress-test">Run Simulation</button>
+                    </div>
+
+                    <div class="stress-test-results" id="stress-test-results" style="display: none;">
+                        <!-- Filled by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Network Tab -->
+                <div class="tab-pane" id="network-tab">
+                    <div class="demo-header">
+                        <h3>Supply Chain Network Visualization</h3>
+                        <p>Interactive graph showing supplier relationships and health</p>
+                    </div>
+
+                    <div class="network-viz" id="network-viz">
+                        <div class="network-legend">
+                            <div><span class="legend-dot green"></span> Healthy (MTTR < 40d)</div>
+                            <div><span class="legend-dot yellow"></span> Watch (MTTR 40-60d)</div>
+                            <div><span class="legend-dot red"></span> At Risk (MTTR > 60d)</div>
+                            <div style="margin-left: 20px;"><span class="legend-dot purple"></span> Diverse Supplier</div>
+                        </div>
+                        <div class="network-stats" id="network-stats" style="text-align: center; margin: 10px 0;">
+                            Loading network...
+                        </div>
+                        <svg id="network-graph" width="100%" height="600"></svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>SCVI Prototype v1.0 | 2025 Ascend Supply Chain Hackathon</p>
+            <p class="policy-note">Policy-Agnostic • Practical • Purposeful</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

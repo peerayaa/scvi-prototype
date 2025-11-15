@@ -1,0 +1,435 @@
+{
+  "supply_chain_baseline": {
+    "company_name": "TechManu
+
+facturing Corp",
+    "total_annual_spend": 100000000,
+    "industry": "electronics",
+    "current_mttr": 67,
+    "new_suppliers_per_year": 4,
+    "total_active_suppliers": 50,
+    "economic_multiplier": 1.45,
+    "jobs_per_million_spend": 12,
+    "wage_premium_percent": 15,
+    "tier23_growth_percent": 10,
+    "suppliers": [
+      {
+        "id": "SUP001",
+        "name": "TechComponents China Ltd",
+        "region": "China",
+        "annual_spend": 28000000,
+        "products": ["Semiconductors", "Microcontrollers"],
+        "diversity_certifications": [],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 5,
+          "credit_rating": "BBB",
+          "profit_margin": 7,
+          "liquidity_ratio": 1.3
+        },
+        "performance": {
+          "quality_score": 92,
+          "on_time_delivery": 94,
+          "mttr_days": 85
+        }
+      },
+      {
+        "id": "SUP002",
+        "name": "Asia Electronics Manufacturing",
+        "region": "Southeast Asia",
+        "annual_spend": 18000000,
+        "products": ["PCB Assembly", "Testing Services"],
+        "diversity_certifications": [],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 8,
+          "credit_rating": "A",
+          "profit_margin": 9,
+          "liquidity_ratio": 1.8
+        },
+        "performance": {
+          "quality_score": 88,
+          "on_time_delivery": 91,
+          "mttr_days": 60
+        }
+      },
+      {
+        "id": "SUP003",
+        "name": "Shanghai Precision Parts",
+        "region": "China",
+        "annual_spend": 15000000,
+        "products": ["Connectors", "Displays"],
+        "diversity_certifications": [],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 3,
+          "credit_rating": "BB",
+          "profit_margin": 6,
+          "liquidity_ratio": 1.1
+        },
+        "performance": {
+          "quality_score": 90,
+          "on_time_delivery": 89,
+          "mttr_days": 95
+        }
+      },
+      {
+        "id": "SUP004",
+        "name": "German Engineering Solutions GmbH",
+        "region": "Europe",
+        "annual_spend": 12000000,
+        "products": ["Power Systems", "Controllers"],
+        "diversity_certifications": [],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 4,
+          "credit_rating": "A",
+          "profit_margin": 11,
+          "liquidity_ratio": 2.2
+        },
+        "performance": {
+          "quality_score": 95,
+          "on_time_delivery": 96,
+          "mttr_days": 40
+        }
+      },
+      {
+        "id": "SUP005",
+        "name": "US Components Inc",
+        "region": "North America",
+        "annual_spend": 8000000,
+        "products": ["Sensors", "Wireless Modules"],
+        "diversity_certifications": [],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 7,
+          "credit_rating": "A",
+          "profit_margin": 10,
+          "liquidity_ratio": 1.9
+        },
+        "performance": {
+          "quality_score": 93,
+          "on_time_delivery": 95,
+          "mttr_days": 35
+        }
+      },
+      {
+        "id": "SUP006",
+        "name": "InnovateMX (WBE)",
+        "region": "Latin America",
+        "annual_spend": 7000000,
+        "products": ["Cable Assemblies", "Packaging"],
+        "diversity_certifications": ["WBE"],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 15,
+          "credit_rating": "BBB",
+          "profit_margin": 9,
+          "liquidity_ratio": 1.6
+        },
+        "performance": {
+          "quality_score": 89,
+          "on_time_delivery": 92,
+          "mttr_days": 45
+        },
+        "impact_metrics": {
+          "local_jobs_created": 145,
+          "wage_premium_percent": 28,
+          "tier2_suppliers_developed": 8
+        }
+      },
+      {
+        "id": "SUP007",
+        "name": "VetTech Solutions (VBE)",
+        "region": "North America",
+        "annual_spend": 4500000,
+        "products": ["Quality Testing", "Logistics"],
+        "diversity_certifications": ["VBE"],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 12,
+          "credit_rating": "BBB",
+          "profit_margin": 8,
+          "liquidity_ratio": 1.5
+        },
+        "performance": {
+          "quality_score": 91,
+          "on_time_delivery": 93,
+          "mttr_days": 38
+        },
+        "impact_metrics": {
+          "local_jobs_created": 82,
+          "wage_premium_percent": 22,
+          "tier2_suppliers_developed": 4
+        }
+      },
+      {
+        "id": "SUP008",
+        "name": "Women in Tech Manufacturing (WBE)",
+        "region": "North America",
+        "annual_spend": 3500000,
+        "products": ["Software Integration", "Testing"],
+        "diversity_certifications": ["WBE", "LGBTBE"],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 18,
+          "credit_rating": "A",
+          "profit_margin": 12,
+          "liquidity_ratio": 2.0
+        },
+        "performance": {
+          "quality_score": 94,
+          "on_time_delivery": 96,
+          "mttr_days": 30
+        },
+        "impact_metrics": {
+          "local_jobs_created": 65,
+          "wage_premium_percent": 30,
+          "tier2_suppliers_developed": 6
+        }
+      },
+      {
+        "id": "SUP009",
+        "name": "Chennai Tech Solutions (MBE)",
+        "region": "India",
+        "annual_spend": 2500000,
+        "products": ["Software Development", "Design"],
+        "diversity_certifications": ["MBE"],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 22,
+          "credit_rating": "BBB",
+          "profit_margin": 14,
+          "liquidity_ratio": 1.7
+        },
+        "performance": {
+          "quality_score": 90,
+          "on_time_delivery": 94,
+          "mttr_days": 42
+        },
+        "impact_metrics": {
+          "local_jobs_created": 98,
+          "wage_premium_percent": 35,
+          "tier2_suppliers_developed": 12
+        }
+      },
+      {
+        "id": "SUP010",
+        "name": "Osaka Precision Ltd",
+        "region": "Japan/Korea",
+        "annual_spend": 1500000,
+        "products": ["Specialized Optics"],
+        "diversity_certifications": [],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 5,
+          "credit_rating": "AA",
+          "profit_margin": 13,
+          "liquidity_ratio": 2.5
+        },
+        "performance": {
+          "quality_score": 97,
+          "on_time_delivery": 98,
+          "mttr_days": 35
+        }
+      }
+    ],
+    "critical_components": [
+      {
+        "name": "Semiconductors",
+        "importance": "critical",
+        "current_suppliers": ["SUP001"],
+        "supplier_count": 1,
+        "risk_level": "high"
+      },
+      {
+        "name": "PCB Assembly",
+        "importance": "critical",
+        "current_suppliers": ["SUP002", "SUP003"],
+        "supplier_count": 2,
+        "risk_level": "medium"
+      },
+      {
+        "name": "Displays",
+        "importance": "critical",
+        "current_suppliers": ["SUP003", "SUP010"],
+        "supplier_count": 2,
+        "risk_level": "medium"
+      },
+      {
+        "name": "Power Systems",
+        "importance": "critical",
+        "current_suppliers": ["SUP004", "SUP005"],
+        "supplier_count": 2,
+        "risk_level": "medium"
+      },
+      {
+        "name": "Sensors",
+        "importance": "critical",
+        "current_suppliers": ["SUP005", "SUP006", "SUP009"],
+        "supplier_count": 3,
+        "risk_level": "low"
+      },
+      {
+        "name": "Cable Assemblies",
+        "importance": "important",
+        "current_suppliers": ["SUP006", "SUP007", "SUP008"],
+        "supplier_count": 3,
+        "risk_level": "low"
+      }
+    ]
+  },
+  "alternative_suppliers": [
+    {
+      "id": "SUP045",
+      "name": "Monterrey Manufacturing (WBE)",
+      "region": "Latin America",
+      "potential_annual_spend": 12000000,
+      "products": ["Semiconductors", "Microcontrollers"],
+      "diversity_certifications": ["WBE"],
+      "tier": 1,
+      "financial_metrics": {
+        "growth_rate": 16,
+        "credit_rating": "A",
+        "profit_margin": 11,
+        "liquidity_ratio": 2.1
+      },
+      "performance": {
+        "quality_score": 91,
+        "on_time_delivery": 94,
+        "mttr_days": 38
+      },
+      "pricing": {
+        "quote_amount": 12600000,
+        "premium_vs_current": 10.5,
+        "tariff_savings_annual": 47000
+      },
+      "impact_metrics": {
+        "local_jobs_created": 180,
+        "wage_premium_percent": 32,
+        "economic_multiplier": 1.9,
+        "tier2_suppliers_developed": 15
+      },
+      "scvi_impact": {
+        "geographic_diversity_gain": 5,
+        "ownership_diversity_gain": 4,
+        "capability_diversity_gain": 3,
+        "regenerative_capacity_gain": 2,
+        "ecosystem_value_gain": 6,
+        "total_scvi_gain": 12
+      }
+    },
+    {
+      "id": "SUP046",
+      "name": "Mumbai Electronics (MBE)",
+      "region": "India",
+      "potential_annual_spend": 10000000,
+      "products": ["PCB Assembly", "Testing Services"],
+      "diversity_certifications": ["MBE"],
+      "tier": 1,
+      "financial_metrics": {
+        "growth_rate": 20,
+        "credit_rating": "BBB",
+        "profit_margin": 13,
+        "liquidity_ratio": 1.8
+        },
+      "performance": {
+        "quality_score": 89,
+        "on_time_delivery": 92,
+        "mttr_days": 45
+      },
+      "pricing": {
+        "quote_amount": 9500000,
+        "premium_vs_current": -5,
+        "tariff_savings_annual": 0
+      },
+      "impact_metrics": {
+        "local_jobs_created": 250,
+        "wage_premium_percent": 40,
+        "economic_multiplier": 2.2,
+        "tier2_suppliers_developed": 22
+      },
+      "scvi_impact": {
+        "geographic_diversity_gain": 4,
+        "ownership_diversity_gain": 5,
+        "capability_diversity_gain": 2,
+        "regenerative_capacity_gain": 3,
+        "ecosystem_value_gain": 8,
+        "total_scvi_gain": 15
+      }
+    },
+    {
+      "id": "SUP047",
+      "name": "Detroit Disabled Veterans Manufacturing (VBE+DOBE)",
+      "region": "North America",
+      "potential_annual_spend": 8000000,
+      "products": ["Cable Assemblies", "Packaging", "Quality Testing"],
+      "diversity_certifications": ["VBE", "DOBE"],
+      "tier": 1,
+      "financial_metrics": {
+        "growth_rate": 14,
+        "credit_rating": "A",
+        "profit_margin": 10,
+        "liquidity_ratio": 1.9
+      },
+      "performance": {
+        "quality_score": 93,
+        "on_time_delivery": 95,
+        "mttr_days": 32
+      },
+      "pricing": {
+        "quote_amount": 8400000,
+        "premium_vs_current": 5,
+        "tariff_savings_annual": 0
+      },
+      "impact_metrics": {
+        "local_jobs_created": 142,
+        "wage_premium_percent": 25,
+        "economic_multiplier": 1.85,
+        "tier2_suppliers_developed": 10
+      },
+      "scvi_impact": {
+        "geographic_diversity_gain": 1,
+        "ownership_diversity_gain": 6,
+        "capability_diversity_gain": 4,
+        "regenerative_capacity_gain": 4,
+        "ecosystem_value_gain": 5,
+        "total_scvi_gain": 11
+      }
+    }
+  ],
+  "stress_test_scenarios": [
+    {
+      "id": "taiwan_crisis",
+      "name": "Taiwan Semiconductor Crisis",
+      "description": "Geopolitical disruption affecting Taiwan-based semiconductor supply",
+      "affected_regions": ["China", "Japan/Korea", "Southeast Asia"],
+      "impact_percentage": 42,
+      "duration_days": 180,
+      "baseline_revenue_at_risk": 6.2,
+      "baseline_mttr": 67,
+      "improved_revenue_at_risk": 3.1,
+      "improved_mttr": 39
+    },
+    {
+      "id": "tariff_surge",
+      "name": "US-China Tariff Escalation",
+      "description": "40% tariff imposed on Chinese electronics imports",
+      "affected_regions": ["China"],
+      "cost_increase_percentage": 40,
+      "affected_spend": 43000000,
+      "additional_cost": 17200000,
+      "mitigation_savings": 8500000
+    },
+    {
+      "id": "pandemic_v2",
+      "name": "Regional Pandemic Outbreak",
+      "description": "COVID-like disruption affecting Southeast Asia manufacturing",
+      "affected_regions": ["Southeast Asia", "India"],
+      "impact_percentage": 35,
+      "duration_days": 120,
+      "baseline_revenue_loss": 8.5,
+      "improved_revenue_loss": 2.8
+    }
+  ]
+}

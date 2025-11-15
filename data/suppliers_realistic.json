@@ -1,0 +1,673 @@
+{
+  "supply_chain_baseline": {
+    "company_name": "GlobalTech Manufacturing Corp",
+    "total_annual_spend": 533000000,
+    "total_spend": 533000000,
+    "industry": "electronics",
+    "current_mttr": 48,
+    "mttr": 14,
+    "new_suppliers_per_year": 12,
+    "new_suppliers_annual": 18,
+    "total_active_suppliers": 45,
+    "total_suppliers": 45,
+    "economic_multiplier": 1.75,
+    "jobs_per_million_spend": 14,
+    "jobs_per_million": 18,
+    "wage_premium_percent": 22,
+    "wage_premium": 28,
+    "tier23_growth_percent": 16,
+    "tier23_growth": 22,
+    "suppliers": [
+      {
+        "id": "SUP001",
+        "name": "Foxconn Technology Group",
+        "region": "China",
+        "annual_spend": 35000000,
+        "products": [
+          "PCB Assembly",
+          "Final Assembly",
+          "Testing"
+        ],
+        "diversity_certifications": [],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 6,
+          "credit_rating": "A",
+          "profit_margin": 8,
+          "liquidity_ratio": 1.5
+        },
+        "performance": {
+          "quality_score": 94,
+          "on_time_delivery": 96,
+          "mttr_days": 45
+        }
+      },
+      {
+        "id": "SUP002",
+        "name": "TSMC (Taiwan Semiconductor)",
+        "region": "China",
+        "annual_spend": 40000000,
+        "products": [
+          "Semiconductors",
+          "Chip Fabrication"
+        ],
+        "diversity_certifications": [],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 15,
+          "credit_rating": "AA",
+          "profit_margin": 35,
+          "liquidity_ratio": 2.8
+        },
+        "performance": {
+          "quality_score": 98,
+          "on_time_delivery": 97,
+          "mttr_days": 90
+        }
+      },
+      {
+        "id": "SUP003",
+        "name": "Samsung Electronics Vietnam",
+        "region": "Southeast Asia",
+        "annual_spend": 30000000,
+        "products": [
+          "Displays",
+          "Memory Chips",
+          "Batteries"
+        ],
+        "diversity_certifications": [],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 12,
+          "credit_rating": "AA",
+          "profit_margin": 18,
+          "liquidity_ratio": 2.2
+        },
+        "performance": {
+          "quality_score": 96,
+          "on_time_delivery": 95,
+          "mttr_days": 35
+        }
+      },
+      {
+        "id": "SUP004",
+        "name": "Flex Ltd (Singapore)",
+        "region": "Southeast Asia",
+        "annual_spend": 35000000,
+        "products": [
+          "Power Systems",
+          "Cable Assemblies"
+        ],
+        "diversity_certifications": [],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 8,
+          "credit_rating": "A",
+          "profit_margin": 10,
+          "liquidity_ratio": 1.7
+        },
+        "performance": {
+          "quality_score": 92,
+          "on_time_delivery": 93,
+          "mttr_days": 42
+        }
+      },
+      {
+        "id": "SUP005",
+        "name": "Bosch Manufacturing (Germany)",
+        "region": "Europe",
+        "annual_spend": 32000000,
+        "products": [
+          "Sensors",
+          "MEMS",
+          "Automotive Components"
+        ],
+        "diversity_certifications": [],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 5,
+          "credit_rating": "AA",
+          "profit_margin": 12,
+          "liquidity_ratio": 2.1
+        },
+        "performance": {
+          "quality_score": 97,
+          "on_time_delivery": 98,
+          "mttr_days": 28
+        }
+      },
+      {
+        "id": "SUP006",
+        "name": "Infineon Technologies (Germany)",
+        "region": "Europe",
+        "annual_spend": 28000000,
+        "products": [
+          "Power Semiconductors",
+          "Microcontrollers"
+        ],
+        "diversity_certifications": [],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 9,
+          "credit_rating": "A",
+          "profit_margin": 15,
+          "liquidity_ratio": 1.9
+        },
+        "performance": {
+          "quality_score": 95,
+          "on_time_delivery": 96,
+          "mttr_days": 32
+        }
+      },
+      {
+        "id": "SUP007",
+        "name": "Jabil Inc (USA - Florida)",
+        "region": "North America",
+        "annual_spend": 48000000,
+        "products": [
+          "Electronics Manufacturing",
+          "Product Assembly"
+        ],
+        "diversity_certifications": [],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 7,
+          "credit_rating": "BBB",
+          "profit_margin": 9,
+          "liquidity_ratio": 1.6
+        },
+        "performance": {
+          "quality_score": 91,
+          "on_time_delivery": 92,
+          "mttr_days": 38
+        }
+      },
+      {
+        "id": "SUP008",
+        "name": "Celestica Inc (Canada)",
+        "region": "North America",
+        "annual_spend": 38000000,
+        "products": [
+          "PCB Assembly",
+          "System Integration"
+        ],
+        "diversity_certifications": [],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 6,
+          "credit_rating": "BBB",
+          "profit_margin": 7,
+          "liquidity_ratio": 1.4
+        },
+        "performance": {
+          "quality_score": 90,
+          "on_time_delivery": 91,
+          "mttr_days": 40
+        }
+      },
+      {
+        "id": "SUP009",
+        "name": "Sanmina Corporation (Mexico - WBE Certified)",
+        "region": "Latin America",
+        "annual_spend": 52000000,
+        "products": [
+          "Optical Systems",
+          "Cable Assemblies",
+          "Testing"
+        ],
+        "diversity_certifications": [
+          "WBE"
+        ],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 14,
+          "credit_rating": "A",
+          "profit_margin": 11,
+          "liquidity_ratio": 1.8
+        },
+        "performance": {
+          "quality_score": 93,
+          "on_time_delivery": 94,
+          "mttr_days": 35
+        },
+        "impact_metrics": {
+          "local_jobs_created": 425,
+          "wage_premium_percent": 28,
+          "tier2_suppliers_developed": 18
+        }
+      },
+      {
+        "id": "SUP010",
+        "name": "Tata Electronics (India - MBE)",
+        "region": "India",
+        "annual_spend": 45000000,
+        "products": [
+          "Power Solutions",
+          "IoT Modules"
+        ],
+        "diversity_certifications": [
+          "MBE"
+        ],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 22,
+          "credit_rating": "BBB",
+          "profit_margin": 16,
+          "liquidity_ratio": 1.9
+        },
+        "performance": {
+          "quality_score": 89,
+          "on_time_delivery": 90,
+          "mttr_days": 48
+        },
+        "impact_metrics": {
+          "local_jobs_created": 680,
+          "wage_premium_percent": 42,
+          "tier2_suppliers_developed": 28
+        }
+      },
+      {
+        "id": "SUP011",
+        "name": "Wipro Engineering (India - MBE)",
+        "region": "India",
+        "annual_spend": 35000000,
+        "products": [
+          "Software Integration",
+          "Testing Services",
+          "Design"
+        ],
+        "diversity_certifications": [
+          "MBE"
+        ],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 18,
+          "credit_rating": "A",
+          "profit_margin": 14,
+          "liquidity_ratio": 2.0
+        },
+        "performance": {
+          "quality_score": 92,
+          "on_time_delivery": 93,
+          "mttr_days": 42
+        },
+        "impact_metrics": {
+          "local_jobs_created": 520,
+          "wage_premium_percent": 38,
+          "tier2_suppliers_developed": 22
+        }
+      },
+      {
+        "id": "SUP012",
+        "name": "Sony Semiconductor (Japan)",
+        "region": "Japan/Korea",
+        "annual_spend": 22000000,
+        "products": [
+          "Image Sensors",
+          "Camera Modules"
+        ],
+        "diversity_certifications": [],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 10,
+          "credit_rating": "AA",
+          "profit_margin": 20,
+          "liquidity_ratio": 2.4
+        },
+        "performance": {
+          "quality_score": 96,
+          "on_time_delivery": 97,
+          "mttr_days": 30
+        }
+      },
+      {
+        "id": "SUP013",
+        "name": "Murata Manufacturing (Japan)",
+        "region": "Japan/Korea",
+        "annual_spend": 20000000,
+        "products": [
+          "Capacitors",
+          "Inductors",
+          "RF Modules"
+        ],
+        "diversity_certifications": [],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 8,
+          "credit_rating": "AA",
+          "profit_margin": 18,
+          "liquidity_ratio": 2.5
+        },
+        "performance": {
+          "quality_score": 97,
+          "on_time_delivery": 98,
+          "mttr_days": 28
+        }
+      },
+      {
+        "id": "SUP014",
+        "name": "Women in Tech Manufacturing LLC (USA - WBE)",
+        "region": "North America",
+        "annual_spend": 38000000,
+        "products": [
+          "Quality Testing",
+          "Certification Services"
+        ],
+        "diversity_certifications": [
+          "WBE",
+          "LGBTBE"
+        ],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 25,
+          "credit_rating": "A",
+          "profit_margin": 13,
+          "liquidity_ratio": 1.9
+        },
+        "performance": {
+          "quality_score": 94,
+          "on_time_delivery": 96,
+          "mttr_days": 25
+        },
+        "impact_metrics": {
+          "local_jobs_created": 145,
+          "wage_premium_percent": 32,
+          "tier2_suppliers_developed": 12
+        }
+      },
+      {
+        "id": "SUP015",
+        "name": "VetForce Electronics (USA - VBE)",
+        "region": "North America",
+        "annual_spend": 35000000,
+        "products": [
+          "Logistics",
+          "Packaging",
+          "Warehousing"
+        ],
+        "diversity_certifications": [
+          "VBE"
+        ],
+        "tier": 1,
+        "financial_metrics": {
+          "growth_rate": 16,
+          "credit_rating": "BBB",
+          "profit_margin": 10,
+          "liquidity_ratio": 1.6
+        },
+        "performance": {
+          "quality_score": 91,
+          "on_time_delivery": 95,
+          "mttr_days": 32
+        },
+        "impact_metrics": {
+          "local_jobs_created": 118,
+          "wage_premium_percent": 25,
+          "tier2_suppliers_developed": 8
+        }
+      }
+    ],
+    "critical_components": [
+      {
+        "name": "Semiconductors / Chips",
+        "importance": "critical",
+        "current_suppliers": [
+          "SUP002",
+          "SUP006"
+        ],
+        "supplier_count": 2,
+        "risk_level": "high",
+        "annual_spend": 142000000
+      },
+      {
+        "name": "PCB Assembly",
+        "importance": "critical",
+        "current_suppliers": [
+          "SUP001",
+          "SUP004",
+          "SUP008"
+        ],
+        "supplier_count": 3,
+        "risk_level": "medium",
+        "annual_spend": 135000000
+      },
+      {
+        "name": "Displays",
+        "importance": "critical",
+        "current_suppliers": [
+          "SUP003"
+        ],
+        "supplier_count": 1,
+        "risk_level": "high",
+        "annual_spend": 45000000
+      },
+      {
+        "name": "Sensors / MEMS",
+        "importance": "critical",
+        "current_suppliers": [
+          "SUP005",
+          "SUP012"
+        ],
+        "supplier_count": 2,
+        "risk_level": "medium",
+        "annual_spend": 46000000
+      },
+      {
+        "name": "Power Systems",
+        "importance": "critical",
+        "current_suppliers": [
+          "SUP004",
+          "SUP010"
+        ],
+        "supplier_count": 2,
+        "risk_level": "medium",
+        "annual_spend": 47000000
+      },
+      {
+        "name": "Testing / Quality",
+        "importance": "important",
+        "current_suppliers": [
+          "SUP009",
+          "SUP014",
+          "SUP011"
+        ],
+        "supplier_count": 3,
+        "risk_level": "low",
+        "annual_spend": 45500000
+      }
+    ]
+  },
+  "alternative_suppliers": [
+    {
+      "id": "ALT001",
+      "name": "Intel Foundry Services (USA)",
+      "region": "North America",
+      "potential_annual_spend": 80000000,
+      "products": [
+        "Semiconductors",
+        "Chip Fabrication"
+      ],
+      "diversity_certifications": [],
+      "tier": 1,
+      "financial_metrics": {
+        "growth_rate": 8,
+        "credit_rating": "AA",
+        "profit_margin": 18,
+        "liquidity_ratio": 2.3
+      },
+      "performance": {
+        "quality_score": 95,
+        "on_time_delivery": 94,
+        "mttr_days": 35
+      },
+      "pricing": {
+        "quote_amount": 88000000,
+        "premium_vs_current": 10,
+        "tariff_savings_annual": 3200000
+      },
+      "impact_metrics": {
+        "local_jobs_created": 1200,
+        "wage_premium_percent": 35,
+        "economic_multiplier": 1.9,
+        "tier2_suppliers_developed": 45
+      },
+      "scvi_impact": {
+        "geographic_diversity_gain": 6,
+        "ownership_diversity_gain": 0,
+        "capability_diversity_gain": 4,
+        "regenerative_capacity_gain": 3,
+        "ecosystem_value_gain": 7,
+        "total_scvi_gain": 14
+      }
+    },
+    {
+      "id": "ALT002",
+      "name": "Grupo Prodensa (Mexico - WBE)",
+      "region": "Latin America",
+      "potential_annual_spend": 42000000,
+      "products": [
+        "PCB Assembly",
+        "Testing",
+        "Final Assembly"
+      ],
+      "diversity_certifications": [
+        "WBE"
+      ],
+      "tier": 1,
+      "financial_metrics": {
+        "growth_rate": 16,
+        "credit_rating": "A",
+        "profit_margin": 12,
+        "liquidity_ratio": 1.9
+      },
+      "performance": {
+        "quality_score": 91,
+        "on_time_delivery": 93,
+        "mttr_days": 38
+      },
+      "pricing": {
+        "quote_amount": 46200000,
+        "premium_vs_current": 10.5,
+        "tariff_savings_annual": 1680000
+      },
+      "impact_metrics": {
+        "local_jobs_created": 756,
+        "wage_premium_percent": 32,
+        "economic_multiplier": 1.95,
+        "tier2_suppliers_developed": 38
+      },
+      "scvi_impact": {
+        "geographic_diversity_gain": 5,
+        "ownership_diversity_gain": 4,
+        "capability_diversity_gain": 3,
+        "regenerative_capacity_gain": 2,
+        "ecosystem_value_gain": 6,
+        "total_scvi_gain": 12
+      }
+    },
+    {
+      "id": "ALT003",
+      "name": "HCL Technologies (India - MBE)",
+      "region": "India",
+      "potential_annual_spend": 28000000,
+      "products": [
+        "Software Integration",
+        "IoT Solutions",
+        "Testing"
+      ],
+      "diversity_certifications": [
+        "MBE"
+      ],
+      "tier": 1,
+      "financial_metrics": {
+        "growth_rate": 20,
+        "credit_rating": "A",
+        "profit_margin": 15,
+        "liquidity_ratio": 2.1
+      },
+      "performance": {
+        "quality_score": 90,
+        "on_time_delivery": 92,
+        "mttr_days": 45
+      },
+      "pricing": {
+        "quote_amount": 26600000,
+        "premium_vs_current": -5,
+        "tariff_savings_annual": 0
+      },
+      "impact_metrics": {
+        "local_jobs_created": 980,
+        "wage_premium_percent": 45,
+        "economic_multiplier": 2.2,
+        "tier2_suppliers_developed": 52
+      },
+      "scvi_impact": {
+        "geographic_diversity_gain": 4,
+        "ownership_diversity_gain": 5,
+        "capability_diversity_gain": 2,
+        "regenerative_capacity_gain": 3,
+        "ecosystem_value_gain": 8,
+        "total_scvi_gain": 15
+      }
+    }
+  ],
+  "stress_test_scenarios": [
+    {
+      "id": "taiwan_crisis",
+      "name": "Taiwan Semiconductor Crisis",
+      "description": "Geopolitical conflict disrupting Taiwan-based semiconductor supply (TSMC, others)",
+      "affected_regions": [
+        "China",
+        "Japan/Korea",
+        "Southeast Asia"
+      ],
+      "affected_suppliers": [
+        "SUP002",
+        "SUP003",
+        "SUP012",
+        "SUP013"
+      ],
+      "impact_percentage": 42,
+      "duration_days": 180,
+      "baseline_revenue_at_risk": 6.2,
+      "baseline_mttr": 90,
+      "improved_revenue_at_risk": 3.1,
+      "improved_mttr": 35
+    },
+    {
+      "id": "tariff_surge",
+      "name": "US-China Tariff Escalation",
+      "description": "40% tariff imposed on all Chinese electronics imports",
+      "affected_regions": [
+        "China"
+      ],
+      "affected_suppliers": [
+        "SUP001",
+        "SUP002"
+      ],
+      "cost_increase_percentage": 40,
+      "affected_spend": 205000000,
+      "additional_cost": 82000000,
+      "mitigation_savings": 56000000
+    },
+    {
+      "id": "pandemic_v2",
+      "name": "Southeast Asia Manufacturing Shutdown",
+      "description": "Regional pandemic causing 6-month manufacturing disruption",
+      "affected_regions": [
+        "Southeast Asia",
+        "India"
+      ],
+      "affected_suppliers": [
+        "SUP003",
+        "SUP004",
+        "SUP010",
+        "SUP011"
+      ],
+      "impact_percentage": 38,
+      "duration_days": 180,
+      "baseline_revenue_loss": 8.5,
+      "improved_revenue_loss": 2.8
+    }
+  ]
+}
